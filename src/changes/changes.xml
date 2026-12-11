@@ -32,6 +32,7 @@
       <action type="update" dev="ggregory" due-to="Gary Gregory, Dependabot">Bump maven.dependency.version from 3.10.0 to 3.10.3.</action>
       <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.velocity:velocity-engine-core from 2.4.1 to 2.5.</action>
       <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.plexus:plexus-velocity from 2.4.0 to 2.4.1.</action>
+      <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:jdepend-maven-plugin from 2.2.1 to 2.3.0.</action>
     </release>
     <release version="1.10.0" date="2026-11-08" description="This is a feature and maintenance release. Java 8 or later is required.">
       <!-- FIX -->
