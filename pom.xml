@@ -102,7 +102,7 @@
     <moditect.skip>true</moditect.skip>
     <japicmp.skip>true</japicmp.skip>
     <!-- Dependency versions -->
-    <commons.jackson.version>2.23.0</commons.jackson.version>
+    <commons.jackson.version>2.23.1</commons.jackson.version>
   </properties>
   <dependencyManagement>
     <dependencies>
